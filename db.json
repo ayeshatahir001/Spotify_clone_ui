@@ -1,0 +1,51 @@
+
+{
+  "users": [
+    { "id": 1, "name": "Anaya", "username": "anaya001", "avatar": "https://i.pravatar.cc/200?img=12", "followers": 128, "following": 74 },
+    { "id": 2, "name": "Ayesha Khan", "username": "ayeshak", "avatar": "https://i.pravatar.cc/200?img=45", "followers": 43, "following": 96 }
+  ],
+
+  "sections": [
+    { "id": 1, "title": "Made For You", "playlistIds": [1, 2] },
+    { "id": 2, "title": "Recently Played", "playlistIds": [3, 1, 4] },
+    { "id": 3, "title": "Popular Right Now", "playlistIds": [4, 3] }
+  ],
+
+  "covers": [
+    { "id": 1, "url": "https://api.dicebear.com/10.x/glass/png?seed=aurora&size=256" },
+    { "id": 2, "url": "https://api.dicebear.com/10.x/glass/png?seed=ember&size=256" },
+    { "id": 3, "url": "https://api.dicebear.com/10.x/glass/png?seed=frost&size=256" },
+    { "id": 4, "url": "https://api.dicebear.com/10.x/glass/png?seed=bloom&size=256" },
+    { "id": 5, "url": "https://api.dicebear.com/10.x/glass/png?seed=dusk&size=256" },
+    { "id": 6, "url": "https://api.dicebear.com/10.x/glass/png?seed=neon&size=256" }
+  ],
+
+  "playlists": [
+    { "id": 1, "userId": 1, "name": "Late Night Drive", "description": "Windows down, city lights.", "cover": "https://api.dicebear.com/10.x/glass/png?seed=drive&size=256", "isPublic": true, "createdAt": "2024-02-18T21:30:00.000Z" },
+    { "id": 2, "userId": 1, "name": "Focus Flow", "description": "Low vocals, high concentration.", "cover": "https://api.dicebear.com/10.x/glass/png?seed=focus&size=256", "isPublic": false, "createdAt": "2024-05-09T08:00:00.000Z" },
+    { "id": 3, "userId": 1, "name": "Desi Vibes", "description": "Coke Studio and around it.", "cover": "https://api.dicebear.com/10.x/glass/png?seed=desi&size=256", "isPublic": true, "createdAt": "2023-09-14T19:20:00.000Z" },
+    { "id": 4, "userId": 2, "name": "Throwback 2000s", "description": "Ringtone-era classics.", "cover": "https://api.dicebear.com/10.x/glass/png?seed=throwback&size=256", "isPublic": true, "createdAt": "2024-08-27T22:14:00.000Z" }
+  ],
+
+  "songs": [
+    { "id": 1,  "playlistId": 1, "title": "Nightcall", "artist": "Kavinsky", "duration": 257, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s1&size=256" },
+    { "id": 2,  "playlistId": 1, "title": "Midnight City", "artist": "M83", "duration": 243, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s2&size=256" },
+    { "id": 3,  "playlistId": 1, "title": "Instant Crush", "artist": "Daft Punk", "duration": 337, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s3&size=256" },
+    { "id": 4,  "playlistId": 1, "title": "Sunset Lover", "artist": "Petit Biscuit", "duration": 236, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s4&size=256" },
+
+    { "id": 5,  "playlistId": 2, "title": "Nuvole Bianche", "artist": "Ludovico Einaudi", "duration": 348, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s5&size=256" },
+    { "id": 6,  "playlistId": 2, "title": "An Ending (Ascent)", "artist": "Brian Eno", "duration": 264, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s6&size=256" },
+    { "id": 7,  "playlistId": 2, "title": "Intro", "artist": "The xx", "duration": 127, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s7&size=256" },
+    { "id": 8,  "playlistId": 2, "title": "Time", "artist": "Hans Zimmer", "duration": 275, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s8&size=256" },
+
+    { "id": 9,  "playlistId": 3, "title": "Pasoori", "artist": "Ali Sethi", "duration": 250, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s9&size=256" },
+    { "id": 10, "playlistId": 3, "title": "Tu Jhoom", "artist": "Naseebo Lal", "duration": 322, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s10&size=256" },
+    { "id": 11, "playlistId": 3, "title": "Afreen Afreen", "artist": "Rahat Fateh Ali Khan", "duration": 315, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s11&size=256" },
+    { "id": 12, "playlistId": 3, "title": "Kana Yaari", "artist": "Kaifi Khalil", "duration": 231, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s12&size=256" },
+
+    { "id": 13, "playlistId": 4, "title": "In the End", "artist": "Linkin Park", "duration": 216, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s13&size=256" },
+    { "id": 14, "playlistId": 4, "title": "Mr. Brightside", "artist": "The Killers", "duration": 222, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s14&size=256" },
+    { "id": 15, "playlistId": 4, "title": "Chasing Cars", "artist": "Snow Patrol", "duration": 267, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s15&size=256" },
+    { "id": 16, "playlistId": 4, "title": "Complicated", "artist": "Avril Lavigne", "duration": 244, "cover": "https://api.dicebear.com/10.x/glass/png?seed=s16&size=256" }
+  ]
+}
